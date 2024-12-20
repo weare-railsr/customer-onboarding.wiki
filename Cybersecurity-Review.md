@@ -1,8 +1,8 @@
 # Helpful Overview Documents
 
 1. Organization Chart showing key roles and (dotted) reporting lines.
-1. size of team(s) and roles under them
-1. statement (if necessary) on independence and non-subordination
+   1. size of team(s) and roles under them
+   1. statement (if necessary) on independence and non-subordination
 1. RACI Matrix (ideally) — which roles are responsible and accountable for what?
 1. "Network Diagram" — overview of the technology used, how components communicate. built/bought.
 1. Data Flow Diagram — what types of data flow through which components
