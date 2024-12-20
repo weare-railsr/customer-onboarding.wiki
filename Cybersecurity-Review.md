@@ -30,7 +30,7 @@
 1. Encryption Keys, and Secrets Management
    1. Key Management
    1. Key Lifecycle
-   1. Cryptoperiods
+   1. Cryptoperiods — see e.g. [NIST SP 800-57](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final)
    1. Key Protections
 1. Password policy (including MFA and Password Managers)
 1. Minimal Technical Requirements for workers & contractors' devices
